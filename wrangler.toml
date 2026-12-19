@@ -1,15 +1,20 @@
-name = "high-performance-doh-proxy-worker"
+# wrangler.toml
+name = 'doh-proxy-worker'
 main = "workers.js"
 compatibility_date = "2023-05-22"
 
 # Development environment
 [env.dev]
-name = "high-performance-doh-proxy-worker-dev"
+name = 'doh-proxy-worker'
 vars = { ENVIRONMENT = "development" }
+# ...
+[vars]
+ENVIRONMENT = "development"
+# ...
 
 # Production environment
 [env.production]
-name = "high-performance-doh-proxy-worker"
+name = 'doh-proxy-worker'
 vars = { ENVIRONMENT = "production" }
 
 # Performance optimizations
